@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>CFBundleName</key><string>ClipShelf</string>
+    <key>CFBundleDisplayName</key><string>ClipShelf</string>
+    <key>CFBundleExecutable</key><string>ClipShelf</string>
+    <key>CFBundleIdentifier</key><string>local.clipshelf.mac</string>
+    <key>CFBundlePackageType</key><string>APPL</string>
+    <key>CFBundleIconFile</key><string>ClipShelf</string>
+    <key>CFBundleShortVersionString</key><string>1.1.0</string>
+    <key>CFBundleVersion</key><string>2</string>
+    <key>LSMinimumSystemVersion</key><string>14.0</string>
+    <key>NSHighResolutionCapable</key><true/>
+    <key>NSPrincipalClass</key><string>NSApplication</string>
+    <key>NSHumanReadableCopyright</key><string>ClipShelf · Local clipboard and screen pins</string>
+    <key>NSScreenCaptureUsageDescription</key>
+    <string>Copy a screen region or display it as a live pin. The selected region stays on this Mac.</string>
+    <key>UTExportedTypeDeclarations</key>
+    <array>
+        <dict>
+            <key>UTTypeIdentifier</key><string>local.clipshelf.history-item</string>
+            <key>UTTypeDescription</key><string>ClipShelf item</string>
+            <key>UTTypeConformsTo</key><array><string>public.data</string></array>
+        </dict>
+    </array>
+</dict>
+</plist>
